@@ -1,8 +1,8 @@
 package chuong7;
 
 public class NhanVien {
-    protected String tenNhanVien;
-    protected double heSoLuong;
+    private String tenNhanVien;
+    private double heSoLuong;
     private static double luongCoBan;
     public final double LUONG_MAX = 100000000;
     public NhanVien(String ten, double heSo){
@@ -48,3 +48,4 @@ public class NhanVien {
         System.out.println("Nhan vien: " + getTenNhanVien() + ",luong co ban:" + getLuongCoBan() + ", he so luong: " + getHeSoLuong() + ", tong luong: " + tinhLuong() );
     }
 }
+
