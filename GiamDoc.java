@@ -2,7 +2,7 @@ package chuong7;
 
 public class GiamDoc extends NhanVien implements QuanLy {
     private double phuCap;
-    private static double loiNhuanCongTy;
+    public static double loiNhuanCongTy;
     public GiamDoc(String ten, double heso, double phucap){
         super(ten, heso);
         phuCap = phucap;
@@ -30,3 +30,4 @@ public class GiamDoc extends NhanVien implements QuanLy {
         + ", he so luong: " + getHeSoLuong() + ", phu cap: " + phuCap + ", hoa hong: " + tinhHoaHong() + ", tong luong: " + tinhLuong());
     } 
 }
+
